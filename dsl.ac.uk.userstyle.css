@@ -1,0 +1,138 @@
+  	/* ==UserStyle==
+@name           dsl.ac.uk
+@namespace      github.com/openstyles/stylus
+@version        1.0.0
+@description    A new userstyle
+@author         Me
+==/UserStyle== */
+  	@-moz-document domain("dsl.arc.uk") {
+  		#searchNavBox {
+  			background-color: #282D30;
+  			color: #fff;
+  			#searchLastPara a {
+  				color: white
+  			}
+  		}
+
+  		body div#header {
+  			background: #fff0 background-color: #fff0;
+  			border-bottom: none;
+  			padding-top: 0;
+  		}
+  		#toggleSearchPane {}
+  		.stickyLeft {
+  			top: 5rem;
+  		}
+  		p#resultsSwitcher a#sndSwitch {
+  			color: #000000e6 !important;
+  		}
+  		a#dostSwitch {
+  			color: #d0d0d0e5
+  		}
+  		#nav,
+  		#firstFixed {
+  			background-color: #fff0;
+  			border-bottom: none;
+  			width: 80vw;
+  			box-shadow: none;
+  			h3 {
+  				color: #f9f900 font-size: 26px;
+  			}
+  		}
+  		#nav {
+  		}
+
+  		#browseBox {
+  			background-color: #20557c5e;
+  		}
+
+  		html body div#footer {
+  			background-color: #0000 !important;
+  		}
+  		#main,
+  		#mainInner {
+  			background: #1b1e20;
+  			color: white;
+  		}
+  		#mainInner {
+  			width: 72vw;
+  		}
+  		body {
+  			background-color: #1b1e20 !important;
+  		}
+  		#entryRight {
+  			margin-left: auto !important;
+  			margin-top: 14rem;
+  		}
+  		.cit.even,
+  		.cit.odd {
+  			margin-bottom: 0.6rem;
+  		}
+  		div#entry {
+  			color: white;
+  			width: 58vw !important;
+
+  			p#first span.form {
+  				color: #f9f900;
+  			}
+
+  			#searchNavBox,
+  			p {
+  				margin-bottom: 16px;
+  			}
+  			#aboutEntry {
+  				background-color: #282d30;
+  			}
+
+  			.cno {
+  				color: yellow;
+  			}
+  			.geo {
+  				color: #ffab47;
+  			}
+  			.xref {
+  				color: #ee2c47;
+  			}
+  			span.cref a span.citAuthor {
+  				color: #4c68ff !important;
+  			}
+  			.cref a {
+  				color: #4c68ff;
+  			}
+  			i {
+  				color: #ff85fd;
+  			}
+  			b {
+  				color: #ff0018;
+  			}
+  			.cno {
+  				color: yellow;
+  			}
+  			.date {
+  				color: #ff4633;
+  			}
+  			.cref {
+  				color: #ff978c;
+  			}
+  			.geo {
+  				color: #ffab47;
+  			}
+  			sup {
+  				color: #a1ff6c;
+  			}
+  			.even {
+  				background-color: #282d30
+  			}
+  			.odd {
+  				background-color: #1B1E20;
+  				border: 1px solid #4b5962 !important;
+  			}
+
+  			#relevanceNote {
+  				color: white;
+  			}
+  			ol li.even {
+  				background-color: #859dac;
+  			}
+  		}
+  	}
